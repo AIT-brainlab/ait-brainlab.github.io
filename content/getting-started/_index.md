@@ -4,12 +4,12 @@ layout: "lab-page"
 toc: true
 draft: false
 ---
-Propose an idea or join an [available project](/available-projects/). Prepare the one-page note below and bring it to a discussion. Your topic does not need to be polished or proven novel; reading and a small investigation will help shape it.
+Interested in joining AIT Brain Lab for a master’s or PhD research project? Choose a starting point, prepare a short note, and email it to Dr. Chaklam Silpasuwanchai.
 
 ## 1. Choose a Starting Point
 
-- **Your own idea:** Explain the problem you have noticed and why it interests you.
-- **An existing project:** Identify the project and the part you would like to explore. You can begin with a project-interest note if the research question is not yet clear.
+- **Join an existing project.** Browse [Available Projects](/available-projects/), pick one that interests you, and describe the part you’d like to explore and what you can bring to it. A short note about your interest is enough if you’re still working out the question.
+- **Propose your own idea.** Identify a problem you’ve noticed, explain why it matters, and sketch one focused question using the outline below. You can refine the question and check its novelty as you read.
 
 Review our [Research Areas](/projects/) and note the skills you already have, what you need to learn, your degree, and the time available.
 
@@ -37,7 +37,9 @@ For example, “build an AI sales agent” is a starting direction. A more focus
 
 ## 3. Discuss and Refine Together
 
-Bring your note and the closest papers to the first project discussion. We will consider the importance of the problem, overlap with prior work, fit with the lab, available resources, and an appropriate scope.
+Email your note to [Dr. Chaklam Silpasuwanchai](mailto:chaklam@ait.asia?subject=AIT%20Brain%20Lab%20research%20interest). In your email, include your name, degree or programme you’re applying for, relevant skills, and when you hope to start. Attach or link your one-page idea or short project-interest note.
+
+If we arrange a first discussion, bring your note and any close papers you’ve found. We will consider the importance of the problem, overlap with prior work, fit with the lab, available resources, and an appropriate scope.
 
 - **PhD:** Work toward an original contribution and a research direction you can increasingly lead.
 - **Master’s:** Define an identifiable piece of work, usually within a PhD or grant project, that meets your learning goals and degree requirements.
@@ -102,7 +104,7 @@ For computational experiments, record data splits, model and code versions, sett
 
 ### Use AI With Judgment
 
-AI can synthesise papers and organise evidence. You must judge what is missing, what may be novel, and why the question matters. Verify sources and explain your decisions in your own words. See [AI for Research](/ai/).
+AI can synthesise papers and organise evidence. You must judge what is missing, what may be novel, and why the question matters. Verify sources and explain your decisions in your own words. See [Claude Skills](/ai/).
 
 ### Shared Responsibilities
 
