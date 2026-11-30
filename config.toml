@@ -95,6 +95,11 @@ title = "AIT Brain Lab"
   parent = 'students'
   weight = 11
 [[menu.main]]
+  name = 'ASL Usage'
+  pageRef = '/asl-usage'
+  parent = 'students'
+  weight = 12
+[[menu.main]]
   name = 'Publications'
   pageRef = '/publications'
   weight = 50
