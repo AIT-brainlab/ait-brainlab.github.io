@@ -5,7 +5,7 @@ toc: true
 draft: false
 ---
 
-Choose a publication venue by the contribution and evidence your work offers. This page includes journals and relevant conferences. Scope comes first; check current author instructions, deadlines, publication charges, and institutional agreements before submission.
+Choose a publication venue by the contribution and evidence your work offers. This page includes journals and relevant conferences.
 
 ## Choose the venue by the contribution
 
@@ -17,7 +17,7 @@ The same topic can produce different contributions. Choose the readers who need 
 | A new language-model method or evaluation | NLP methods, resources, or language-model behaviour. |
 | A general learning method with broad evidence | Machine-learning methods, theory, or substantial empirical insight. |
 
-**Before selecting a venue:** Find two recent papers with a contribution and evidence pattern similar to yours. Explain why their readership would need your result. Neither an AI topic nor a prestigious venue name establishes fit. A specialist journal may be the right home for a focused contribution.
+**Before selecting a venue:** Find two recent papers with a contribution and evidence pattern similar to yours.
 
 ## Leading conferences
 
@@ -28,10 +28,6 @@ The same topic can produce different contributions. Choose the readers who need 
 | [EMNLP](https://aclanthology.org/venues/emnlp/) · Natural language processing | The work offers strong empirical results, datasets, methods, or evaluation for NLP and language models. | [218](https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=eng_computationallinguistics) |
 | [NeurIPS](https://neurips.cc/) · Machine learning and AI | The paper offers strong technical or scientific insight with rigorous evaluation. | [371](https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=eng_artificialintelligence) |
 | [ICML](https://icml.cc/) · Machine learning | The central contribution is a machine-learning method, theory, analysis, or substantial empirical result. | [272](https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=eng_artificialintelligence) |
-
-**Metrics checked 4 November 2026.** Conferences show Google Scholar **h5-index** (2025 edition, papers from 2020-2024); journals show **Journal Impact Factor (IF)**. Metric years are shown where verified; other linked figures are the publisher's current display. The four previously missing IF values are cross-checked against the [2026 JCR list hosted by a research institute](https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf); its year labels refer to release years (2026 release, 2025 metric). TMLR has no official JIF listed; alternative citation metrics are not substituted.
-
-**Timing:** first decision includes desk decisions; post-review decision means the first external-review cycle. Neither guarantees acceptance. Revisions add time; unverified entries link to current guidance.
 
 ## HCI journals: Core and interactive systems
 
