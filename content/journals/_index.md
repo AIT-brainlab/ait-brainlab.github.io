@@ -73,6 +73,6 @@ The same topic can produce different contributions. Choose the readers who need 
 {{< /journal-comparison >}}
 
 
-**Free to read is not always free to publish.** APC means article processing charge. For hybrid journals, the subscription route has no OA APC; optional open access may be paid or covered by an agreement. Check other possible charges and funder requirements before choosing the route.
+APC means article processing charge. For hybrid journals, the subscription route has no OA APC; optional open access may be paid or covered by an agreement. Check other possible charges and funder requirements before choosing the route.
 
 **ACM in 2026:** all publications are open access. Eligible institutional coverage or waivers can remove the author payment; otherwise subsidised journal APCs are **US$1,450**, or **US$950 with at least one ACM/SIG member**. [ACM author guidance](https://prod-authors.acm.bloomreach.cloud/open-access/acm-open-for-authors-home) · [pricing and 2027 changes](https://prod-libraries.acm.bloomreach.cloud/acmopen/apc-list-pricing).
