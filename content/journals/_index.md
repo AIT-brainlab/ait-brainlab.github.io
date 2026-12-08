@@ -17,7 +17,7 @@ The same topic can produce different contributions. Choose the readers who need 
 | A new language-model method or evaluation | NLP methods, resources, or language-model behaviour. |
 | A general learning method with broad evidence | Machine-learning methods, theory, or substantial empirical insight. |
 
-**Before selecting a venue:** Find two recent papers with a contribution and evidence pattern similar to yours. Explain why their readership would need your result. Neither an AI topic nor a prestigious venue name establishes fit. A specialist journal may be the right home for a focused contribution.
+**Before selecting a venue:** Find two recent papers with a contribution and evidence pattern similar to yours.
 
 ## Leading conferences
 
