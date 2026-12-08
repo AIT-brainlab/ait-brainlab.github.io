@@ -60,7 +60,7 @@ title = "AIT Brain Lab"
   parent = 'students'
   weight = 4
 [[menu.main]]
-  name = 'Journals'
+  name = 'Venue'
   pageRef = '/journals'
   parent = 'students'
   weight = 5
