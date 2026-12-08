@@ -5,11 +5,11 @@ toc: true
 draft: false
 ---
 
-Choose a publication venue by the contribution and evidence your work offers. This page includes journals and relevant conferences.
+Pick a venue based on what your work contributes and the evidence you have. This page lists journals and relevant conferences.
 
 ## Choose the venue by the contribution
 
-The same topic can produce different contributions. Choose the readers who need your finding.
+The same topic can lead to different contributions. Pick the readers who need your finding.
 
 | Negotiation research contributes… | Look for a venue that values… |
 | --- | --- |
@@ -17,7 +17,7 @@ The same topic can produce different contributions. Choose the readers who need 
 | A new language-model method or evaluation | NLP methods, resources, or language-model behaviour. |
 | A general learning method with broad evidence | Machine-learning methods, theory, or substantial empirical insight. |
 
-**Before selecting a venue:** Find two recent papers with a contribution and evidence pattern similar to yours.
+**Before you pick a venue:** find two recent papers whose contribution and evidence look like yours.
 
 ## Leading conferences
 
@@ -73,6 +73,6 @@ The same topic can produce different contributions. Choose the readers who need 
 {{< /journal-comparison >}}
 
 
-APC means article processing charge. For hybrid journals, the subscription route has no OA APC; optional open access may be paid or covered by an agreement.
+APC means article processing charge. For hybrid journals, the normal subscription route has no OA APC. Open access is optional, and it may be paid by you or covered by an agreement.
 
-**ACM in 2026:** all publications are open access. Eligible institutional coverage or waivers can remove the author payment; otherwise subsidised journal APCs are **US$1,450**, or **US$950 with at least one ACM/SIG member**. [ACM author guidance](https://prod-authors.acm.bloomreach.cloud/open-access/acm-open-for-authors-home) · [pricing and 2027 changes](https://prod-libraries.acm.bloomreach.cloud/acmopen/apc-list-pricing).
+**ACM in 2026:** all publications are open access. Institutional coverage or a waiver can remove the author payment if you are eligible. Otherwise the subsidised journal APC is **US$1,450**, or **US$950 with at least one ACM/SIG member**. [ACM author guidance](https://prod-authors.acm.bloomreach.cloud/open-access/acm-open-for-authors-home) · [pricing and 2027 changes](https://prod-libraries.acm.bloomreach.cloud/acmopen/apc-list-pricing).

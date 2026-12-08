@@ -46,7 +46,7 @@ Follow this usual five-part structure.
 - Are the baseline, information, effort, and resources fair?
 - Are hypotheses, IVs, DVs, controls, and analysis clear where applicable?
 - Could confounds, leakage, sampling, or another explanation account for the result?
-- Are uncertainty, failures, limitations, and enough detail to reproduce the work reported?
+- Do you report uncertainty, failures, limitations, and enough detail for others to reproduce the work?
 
 ## Writing Check
 
@@ -54,5 +54,5 @@ Follow this usual five-part structure.
 - Do the question, method, results, and conclusion form one argument?
 - Does each important claim have evidence, with verified references and numbers?
 - Do figures and terminology match the text?
-- Are planned work, actual findings, and interpretations clearly distinguished?
-- Are novelty and limitations explained honestly, without overselling?
+- Is it clear what is planned, what you found, and what you interpret?
+- Do you explain novelty and limitations honestly, without overselling?

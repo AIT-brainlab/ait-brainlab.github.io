@@ -11,13 +11,13 @@ draft: false
 
 3. **Put novelty and validity first.** What is new compared with the closest work? Does your evidence support what you claim? A complicated system cannot compensate for a weak answer to either question.
 
-4. **Read top-tier papers first, especially peer-reviewed work.** Learn how strong researchers frame questions, design studies, and support their conclusions. Then follow the relevant specialist work and recent preprints; a venue name alone does not make a claim correct.
+4. **Read top-tier papers first, especially peer-reviewed work.** Learn how strong researchers frame questions, design studies, and support their conclusions. Then read the relevant specialist work and recent preprints. A venue name alone does not make a claim correct.
 
 5. **Do what you are really curious about.** Choose a question you want to understand, not just a fashionable tool you want to use. Curiosity gives you a reason to keep digging when the easy answers run out.
 
 6. **Your first question is usually not your best question.** Challenge yourself: Why does this matter? Has someone already answered it? Is there a simpler explanation? Keep refining the question as you learn.
 
-7. **Avoid topics with too many unknowns.** If the project depends on getting a new dataset, inventing a method, and figuring out how to evaluate it, each unknown can delay the whole study. Keep the question you care about and narrow it until you can run a first test with the time, data, and tools you have.
+7. **Avoid topics with too many unknowns.** If your project needs a new dataset, a new method, and a new way to evaluate it, every unknown can delay the whole study. Keep the question you care about, but narrow it until you can run a first test with the time, data, and tools you have.
 
 8. **Your knowledge gap may not be a research gap.** Read the closest papers and write down what they already answer and what important question they leave open. If they already answer your question, use what you learned to ask a better one.
 
@@ -32,12 +32,12 @@ draft: false
 
 11. **Keep thinking about factors and outcomes: IVs and DVs.** What exactly do you want to study or change? What outcome will you measure? What is your hypothesis, and what result would challenge it? Define success before looking at the results.
 
-12. **Learn how strong papers frame their argument.** Study their structure and logic, then write in your own words. Every paper has limitations; persuasive writing makes the contribution and its boundaries clear. It does not hide weak evidence.
+12. **Learn how strong papers frame their argument.** Study their structure and logic, then write in your own words. Every paper has limitations. Good writing shows what the contribution is and where it stops. It does not hide weak evidence.
 
 13. **Put your soul into it.** Research needs curiosity, focus, and care. If you work randomly without thinking deeply about the question, you are unlikely to get there. Work consistently, reflect honestly, and let what you learn guide your next step.
 
 ## Further Reading
 
-Chaklam's [topic selection](https://chaklam.com/articles/how-to-choose-a-good-topic/), [related-work search](https://chaklam.com/articles/how-to-find-related-work-efficiently/), and [research principles](https://chaklam.com/articles/essence-of-great-research/) expand on these points.
+Chaklam's blog posts on [topic selection](https://chaklam.com/articles/how-to-choose-a-good-topic/), [related-work search](https://chaklam.com/articles/how-to-find-related-work-efficiently/), and [research principles](https://chaklam.com/articles/essence-of-great-research/) go deeper on these points.
 
-Other perspectives: [Hamming](https://www.cs.virginia.edu/~robins/YouAndYourResearch.html), [Uri Alon](https://www.weizmann.ac.il/mcb/alon/sites/mcb.UriAlon/files/uploads/nurturing/howtochoosegoodproblem.pdf), [Karpathy](https://karpathy.github.io/2016/09/07/phd/), and [Heilmeier's questions](https://www.darpa.mil/about/heilmeier-catechism). Adapt the advice to your project and programme.
+Other perspectives: [Hamming](https://www.cs.virginia.edu/~robins/YouAndYourResearch.html), [Uri Alon](https://www.weizmann.ac.il/mcb/alon/sites/mcb.UriAlon/files/uploads/nurturing/howtochoosegoodproblem.pdf), [Karpathy](https://karpathy.github.io/2016/09/07/phd/), and [Heilmeier's questions](https://www.darpa.mil/about/heilmeier-catechism). Adapt the advice to your own project and programme.

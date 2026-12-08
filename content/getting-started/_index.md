@@ -6,59 +6,59 @@ draft: false
 ---
 ## 1. Choose a Starting Point
 
-- **Join an existing project.** Browse [Available Projects](/available-projects/), pick one that interests you, and describe the part you’d like to explore and what you can bring to it.
-- **Propose your own idea.** Identify a problem you’ve noticed, explain why it matters, and sketch one focused question using the outline below. You can refine the question and check its novelty as you read.
+- **Join an existing project.** Browse [Available Projects](/available-projects/), pick one you like, and tell us which part you want to explore and what you can bring.
+- **Propose your own idea.** Find a problem you have noticed, explain why it matters, and write one focused question using the outline below. You can sharpen the question and check its novelty as you read.
 
-Review our [Research Areas](/projects/) and note the skills you already have, what you need to learn, your degree, and the time available.
+Look at our [Research Areas](/projects/). Then write down the skills you already have, what you still need to learn, your degree, and how much time you have.
 
 ## 2. Prepare a One-Page Idea
 
 | Part | What to write |
 | --- | --- |
-| Background | What is the context? What do existing approaches do? Cite the closest relevant work you have read. |
-| Problem | What remains difficult, unexplained, or inadequately supported? Who is affected, and why does it matter? |
-| Research question | What specific question will this project try to answer? |
-| Proposed solution or approach | What might you build, investigate, compare, or analyse? Explain why the approach could help. |
-| Evaluation | What evidence would answer the question? Identify a comparison, data or participants, measures, and important limitations. |
-| Expected contribution | What could we learn or gain beyond completing an application? Label this as an expectation, not a result. |
-| Feasibility and first step | What resources and skills are needed? What is the smallest useful investigation you could start with? |
+| Background | What is the context? What do existing approaches do? Cite the closest work you have read. |
+| Problem | What is still hard, unexplained, or weakly supported? Who is affected, and why does it matter? |
+| Research question | What exact question will you try to answer? |
+| Proposed solution or approach | What will you build, study, compare, or analyse? Why could it help? |
+| Evaluation | What evidence would answer your question? Name the comparison, the data or participants, the measures, and the main limitations. |
+| Expected contribution | What could we learn beyond finishing an application? Write it as something you expect, not as a result. |
+| Feasibility and first step | What resources and skills do you need? What is the smallest useful thing you could start with? |
 
-For example, “build an AI sales agent” is a starting direction. A more focused question could be: “Does explicitly stating product limitations improve customers’ understanding and decision quality compared with an agent that only describes benefits?”
+Here is an example. “Build an AI sales agent” is a starting direction, not yet a question. A more focused question could be: “Does explicitly stating product limitations improve customers’ understanding and decision quality compared with an agent that only describes benefits?”
 
 ## 3. Discuss and Refine Together
 
-Email your note to [Dr. Chaklam Silpasuwanchai](mailto:chaklam@ait.asia?subject=AIT%20Brain%20Lab%20research%20interest). In your email, include your name, degree or programme you’re applying for, relevant skills, and when you hope to start. Attach or link your one-page idea or short project-interest note.
+Email your note to [Dr. Chaklam Silpasuwanchai](mailto:chaklam@ait.asia?subject=AIT%20Brain%20Lab%20research%20interest). Tell us your name, your degree or the programme you are applying for, your relevant skills, and when you hope to start. Attach or link your one-page idea or short project-interest note.
 
-If we arrange a first discussion, bring your note and any close papers you’ve found. We will consider the importance of the problem, overlap with prior work, fit with the lab, available resources, and an appropriate scope.
+If we set up a first discussion, bring your note and any close papers you found. We will look at how important the problem is, how much it overlaps with prior work, whether it fits the lab, what resources we have, and how big the scope should be.
 
-- **PhD:** Work toward an original contribution and a research direction you can increasingly lead.
-- **Master’s:** Define an identifiable piece of work, usually within a PhD or grant project, that meets your learning goals and degree requirements.
+- **PhD:** Work toward an original contribution and a research direction that you lead more and more.
+- **Master’s:** Take one clear piece of work, usually inside a PhD or grant project, that fits your learning goals and degree requirements.
 
 ## 4. Working Together
 
 ### Meeting Frequency
 
-- **Early stage: weekly.** Use frequent discussions to refine the question, assess prior work, and plan a feasible study.
-- **Once the direction and plan are established: every two weeks.** Review evidence, resolve bottlenecks, and agree on the next steps.
-- **Later, when the work is progressing independently: on demand.** Request a meeting when a decision, difficulty, or important milestone needs discussion.
+- **Early stage: weekly.** Talk often. Sharpen the question, check prior work, and plan a study you can finish.
+- **Once the direction and plan are clear: every two weeks.** Review the evidence, clear the bottlenecks, and agree on the next steps.
+- **Later, when you are working independently: on demand.** Ask for a meeting when you face a decision, a problem, or a big milestone.
 
-Agree changes in meeting frequency together. Ask for help promptly when stuck.
+We change the meeting frequency together. If you are stuck, ask for help early.
 
 ### Read, Question, and Write Early
 
-Read strong, relevant papers from **ACL, CHI, NeurIPS**, and specialist venues. Examine the question, study design, and evidence supporting each claim.
+Read strong, relevant papers from **ACL, CHI, NeurIPS**, and specialist venues. For each paper, look at the question, the study design, and the evidence behind each claim.
 
-**For your first reading discussion, bring a comparison of three close papers**, selected with the supervisor if needed. For each, record the question, main evidence, limitation, and what it changes about your idea. Trace their references backward and newer papers citing them forward. Search neighbouring terms and relevant specialist venues too; venue reputation alone does not establish that a claim is correct.
+**For your first reading discussion, bring a comparison of three close papers.** Pick them with your supervisor if you need help. For each one, write down the question, the main evidence, one limitation, and what it changes about your idea. Follow their references backward, and follow newer papers that cite them forward. Search neighbouring terms and specialist venues too. A famous venue does not make a claim correct.
 
-Finish with one paragraph: “These studies establish …; they leave … unresolved; answering this matters because …; our first useful test would be ….” Three papers are a manageable starting exercise, not proof that a gap exists. Keep updating the comparison as you find closer work.
+Finish with one paragraph: “These studies establish …; they leave … unresolved; answering this matters because …; our first useful test would be ….” Three papers are a good start, but they do not prove there is a gap. Keep updating the comparison as you find closer work.
 
-Begin drafting the **first three chapters** early, following your programme's required structure. These will usually cover:
+Start drafting the **first three chapters** early, using your programme's required structure. They usually cover:
 
 1. **Introduction:** Background, problem, research questions, objectives, and expected contribution.
-2. **Literature review:** A critical synthesis of the closest work and the gap your project addresses.
+2. **Literature review:** A critical summary of the closest work, and the gap your project fills.
 3. **Methodology:** The proposed approach, study or system design, evaluation, analysis, and feasibility.
 
-Revise these chapters as you learn. Distinguish planned methods and expected contributions from completed work and findings.
+Revise these chapters as you learn. Keep planned work and expected contributions separate from what you have done and found.
 
 ### Bring Your Thinking to Meetings
 
@@ -70,8 +70,8 @@ Before each meeting, prepare:
 - **Proposed next steps:** What do you recommend doing next, and why? Bring alternatives when useful.
 - **Support needed:** What decision, feedback, or resource do you need from the supervisor or team?
 
-Bring your interpretation and proposed action, even when the answer is uncertain.
+Bring your own interpretation and your own proposed action, even if you are not sure.
 
 ### Before Booking a Proposal or Defense
 
-**Send the report to the supervisor before booking your proposal presentation or final defense.** Allow time for final comments and any necessary revisions. Agree on the review timeline with the supervisor before making booking arrangements, and follow the programme's formal procedures and deadlines.
+**Send your report to your supervisor before you book your proposal presentation or final defense.** Leave time for final comments and revisions. Agree on the review timeline with your supervisor first, then book. Follow your programme's formal procedures and deadlines.
