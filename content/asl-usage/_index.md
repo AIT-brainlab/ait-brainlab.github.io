@@ -9,11 +9,11 @@ Before submitting jobs to the AI and Simulation Laboratory (ASL), read the [ASL 
 
 ## Submit several jobs and run one at a time
 
-You can submit several jobs, and Slurm runs at most one per person at a time. Your other jobs stay queued without consuming compute resources. They become eligible to start automatically when your running job ends, once any dependencies are met and resources are available. `AssocMaxJobsLimit` means you have reached your running-job limit. `Dependency` means the job is waiting for a prerequisite.
+You can submit several jobs, but Slurm runs only one per person at a time. The rest wait in the queue and use no compute. When your running job ends, the next one starts automatically, as long as its dependencies are met and resources are free. `AssocMaxJobsLimit` means you have reached your running-job limit. `Dependency` means the job is waiting for a prerequisite.
 
 ## Fair share determines queue priority
 
-Recent GPU use lowers your priority, so someone who submits later but has used less GPU time may run first. The effect of past usage halves every seven days. Time spent waiting and job size also affect priority.
+Heavy recent GPU use lowers your priority. So someone who submits later but used less GPU time may run before you. The effect of past use halves every seven days. Waiting time and job size also matter.
 
 | Command | What it tells you |
 | --- | --- |
@@ -23,4 +23,4 @@ Recent GPU use lowers your priority, so someone who submits later but has used l
 
 ## Request the GPUs you need
 
-Jobs that request more GPUs may wait longer because all requested GPUs must be available at once. If your job fits within **24 GB of GPU memory per GPU**, submit with `-p ASL-gpu,ASL-solar,ASL-lunar` to let Slurm use any of those partitions. Requesting fewer GPUs when your workload allows can also shorten the wait.
+Jobs that ask for more GPUs may wait longer, because all the GPUs must be free at the same time. If your job fits within **24 GB of GPU memory per GPU**, submit with `-p ASL-gpu,ASL-solar,ASL-lunar` so Slurm can use any of those partitions. Asking for fewer GPUs, when your work allows it, also shortens the wait.
