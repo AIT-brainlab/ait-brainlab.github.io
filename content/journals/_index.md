@@ -1,5 +1,5 @@
 ---
-title: "Journals"
+title: "Venue"
 layout: "lab-page"
 toc: true
 draft: false
@@ -25,6 +25,7 @@ The same topic can produce different contributions. Choose the readers who need 
 | --- | --- | --- |
 | [CHI](https://chi.acm.org/) · Human–computer interaction | The main contribution concerns people, interaction, design, or human–AI systems. | [139](https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=eng_humancomputerinteraction) |
 | [ACL](https://www.aclweb.org/portal/) · Natural language processing | The work advances language models, NLP methods, resources, evaluation, or understanding. | [236](https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=eng_computationallinguistics) |
+| [EMNLP](https://aclanthology.org/venues/emnlp/) · Natural language processing | The work offers strong empirical results, datasets, methods, or evaluation for NLP and language models. | [218](https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=eng_computationallinguistics) |
 | [NeurIPS](https://neurips.cc/) · Machine learning and AI | The paper offers strong technical or scientific insight with rigorous evaluation. | [371](https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=eng_artificialintelligence) |
 | [ICML](https://icml.cc/) · Machine learning | The central contribution is a machine-learning method, theory, analysis, or substantial empirical result. | [272](https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=eng_artificialintelligence) |
 

@@ -44,5 +44,5 @@ Final thesis: [slides](https://drive.google.com/file/d/1VSD0-DZHAhDnvD1PSEtpyTjy
 ## Related Guides
 
 - [Research Guide](/researchguide/): develop and test a research contribution.
-- [Journals](/journals/): choose an audience and publication venue.
+- [Venue](/journals/): choose an audience and a publication venue that fits.
 - [AI for Research](/ai/): prompts, verification, and responsible use.
