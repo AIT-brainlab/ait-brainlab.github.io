@@ -5,7 +5,7 @@ toc: true
 draft: false
 ---
 
-Templates, proposal examples, completed work, and lab tools in one place. Open the resource needed for your next decision; you do not need to work through every link.
+Templates, proposal examples, completed work, and lab tools in one place.
 
 ### Templates
 
