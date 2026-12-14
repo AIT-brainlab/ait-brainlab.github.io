@@ -16,8 +16,9 @@
             <a class="{{ if $active }}active{{ end }}" href="{{ .URL }}{{ with .Params.section }}{{ . }}{{ end }}"{{ if and $active (not .HasChildren) }} aria-current="page"{{ end }}>
               <span>{{ .Name }}</span>{{ if .HasChildren }}<i class="bi bi-chevron-down" aria-hidden="true"></i>{{ end }}
             </a>
-            {{ if .HasChildren }}<ul>
+            {{ if .HasChildren }}<ul{{ if eq .Identifier "students" }} class="student-menu"{{ end }}>
               {{ range .Children }}
+                {{ with .Params.group }}<li class="student-group">{{ . }}</li>{{ end }}
                 {{ $childActive := $current.IsMenuCurrent "main" . }}
                 <li><a href="{{ .URL }}"{{ if $childActive }} class="active" aria-current="page"{{ end }}>{{ .Name }}</a></li>
               {{ end }}

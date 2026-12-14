@@ -80,3 +80,20 @@ body .prompt-block pre{margin:0;border:0;font-family:ui-monospace,SFMono-Regular
 }
 
 .hero-research.lab-team-photo img{height:auto;aspect-ratio:4/3;object-fit:contain}
+
+.student-group {
+  color: var(--ait-green);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  padding: 10px 12px 2px;
+  flex-basis: 100%;
+}
+.navbar .dropdown ul.student-menu { max-height: calc(100vh - 150px); overflow-y: auto; }
+.navbar .student-menu .student-group { padding-left: 20px; }
+.navbar .dropdown ul.student-menu a { padding-block: 6px; }
+.student-resource-sidebar .lab-page-links { gap: 2px; }
+@media (max-width: 767px) {
+  .student-resource-sidebar .student-group { padding-left: 7px; }
+}

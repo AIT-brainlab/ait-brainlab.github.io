@@ -44,9 +44,10 @@ title = "AIT Brain Lab"
   pageRef = '/getting-started'
   parent = 'students'
   weight = 1
+  params = { group = 'Getting Started' }
 [[menu.main]]
-  name = 'Research Guide'
-  pageRef = '/researchguide'
+  name = 'Research Mindset'
+  pageRef = '/research-mindset'
   parent = 'students'
   weight = 2
 [[menu.main]]
@@ -55,47 +56,50 @@ title = "AIT Brain Lab"
   parent = 'students'
   weight = 3
 [[menu.main]]
-  name = 'Resources'
-  pageRef = '/resources'
+  name = 'Research Guide'
+  pageRef = '/researchguide'
   parent = 'students'
   weight = 4
-[[menu.main]]
-  name = 'Venue'
-  pageRef = '/journals'
-  parent = 'students'
-  weight = 5
+  params = { group = 'Doing Research' }
 [[menu.main]]
   name = 'Claude Skills'
   pageRef = '/ai'
   parent = 'students'
+  weight = 5
+[[menu.main]]
+  name = 'Resources'
+  pageRef = '/resources'
+  parent = 'students'
   weight = 6
 [[menu.main]]
-  name = 'Research Mindset'
-  pageRef = '/research-mindset'
+  name = 'Publication Venues'
+  pageRef = '/journals'
   parent = 'students'
   weight = 7
+  params = { group = 'Publishing' }
 [[menu.main]]
-  name = 'IRB'
-  pageRef = '/irb'
+  name = 'Top-tier Research'
+  pageRef = '/top-tier-research'
   parent = 'students'
   weight = 8
-[[menu.main]]
-  name = 'Reimbursements'
-  pageRef = '/reimbursements'
-  parent = 'students'
-  weight = 9
 [[menu.main]]
   name = 'Open Access Publishing'
   pageRef = '/open-access/'
   parent = 'students'
-  weight = 10
+  weight = 9
 [[menu.main]]
-  name = 'Top-tier research?'
-  pageRef = '/top-tier-research'
+  name = 'IRB'
+  pageRef = '/irb'
+  parent = 'students'
+  weight = 10
+  params = { group = 'Administration' }
+[[menu.main]]
+  name = 'Reimbursements'
+  pageRef = '/reimbursements'
   parent = 'students'
   weight = 11
 [[menu.main]]
-  name = 'ASL Usage'
+  name = 'ASL GPU Usage'
   pageRef = '/asl-usage'
   parent = 'students'
   weight = 12
